@@ -31,7 +31,10 @@
 |상품 수정|post|/posts/update|{post_id_give: post_id, title_give: title, img_url_give: img_url, price_give: price, content_give: content, username_give: username, x_give: x(경도), y_give: y(위도), address_title_give: address_title , address_give: address}|상품 수정 완료 메세지|
 |상품 삭제|post|/posts/delete|{post_id_give: post_id}|상품 삭제 완료 메세지
 
-## 4. 팀원 별 기능 분배
+## 4. 업데이트된 기능들
+지난 미니 프로젝트에는 게시물 조회, 검색, 등 기능, 그리고 날씨 api를 사용하였습니다.
+이번 프로젝트에서는 로그인, 회원가입 기능과 게시물을 조회, 등록, 검색, 삭제, 수정 가능을 구현할 예정입니다. 그리고 지도 api를 다양하게 활용할 예정이고, 다양한 소셜로그인도 구현해 볼 생각입니다.
+## 5. 팀원 별 기능 분배
 - 승호님: 로그인, 회원가입
 - 우남님: 채팅
 - 호인님: 상품 등록
